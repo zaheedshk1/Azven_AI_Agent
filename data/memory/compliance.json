@@ -1,0 +1,31 @@
+[
+  {
+    "record_id": "REC_4e4f06dd",
+    "category": "COMPLIANCE",
+    "priority": "MEDIUM",
+    "project_id": "PRJ_TEST_001",
+    "workflow_id": null,
+    "timestamp": "2026-05-10 03:31:58.597141",
+    "data": {
+      "rule_id": "NBC_CORRIDOR_WIDTH",
+      "result": "FAIL",
+      "details": {
+        "actual": 900,
+        "required": 1000
+      }
+    },
+    "metadata": {}
+  },
+  {
+    "record_id": "REC_0bf25b79",
+    "category": "COMPLIANCE",
+    "priority": "CRITICAL",
+    "project_id": "PRJ_QUERY_001",
+    "workflow_id": null,
+    "timestamp": "2026-05-10 03:31:58.606480",
+    "data": {
+      "issue": "fire hazard"
+    },
+    "metadata": {}
+  }
+]

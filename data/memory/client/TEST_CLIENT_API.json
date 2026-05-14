@@ -1,0 +1,31 @@
+{
+  "client_id": "TEST_CLIENT_API",
+  "style": {
+    "preferred_styles": {
+      "MINIMAL": 0.46855900000000006
+    },
+    "rejected_styles": [],
+    "luxury_inclination": 0.5,
+    "minimal_maximal_bias": 0.89375
+  },
+  "material": {
+    "preferred_materials": {},
+    "rejected_materials": [],
+    "finish_preferences": {}
+  },
+  "budget": {
+    "spending_range_preferences": {},
+    "luxury_acceptance_score": 0.5,
+    "cost_sensitivity": 0.5,
+    "optimization_priority": 0.5
+  },
+  "lifestyle": {
+    "hosting_frequency": "MODERATE",
+    "work_from_home": false,
+    "family_lifecycle_stage": "UNKNOWN",
+    "wellness_priority": 0.5,
+    "pet_friendly": false
+  },
+  "history": [],
+  "last_updated": "2026-05-12T01:37:57.105228"
+}

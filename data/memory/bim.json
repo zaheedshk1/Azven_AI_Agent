@@ -1,0 +1,28 @@
+[
+  {
+    "record_id": "REC_a908fcf9",
+    "category": "BIM",
+    "priority": "MEDIUM",
+    "project_id": "PRJ_TEST_001",
+    "workflow_id": null,
+    "timestamp": "2026-05-10 03:31:58.588962",
+    "data": {
+      "relationship_type": "CONNECTED_TO",
+      "source": "Room_A",
+      "target": "Corridor_B"
+    },
+    "metadata": {}
+  },
+  {
+    "record_id": "REC_bcdb2f6f",
+    "category": "BIM",
+    "priority": "MEDIUM",
+    "project_id": "PRJ_SNAP_001",
+    "workflow_id": null,
+    "timestamp": "2026-05-10 03:31:58.622811",
+    "data": {
+      "element": "Wall_1"
+    },
+    "metadata": {}
+  }
+]

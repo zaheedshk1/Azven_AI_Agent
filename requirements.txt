@@ -1,0 +1,6 @@
+langgraph
+fastapi
+pydantic
+pytest
+chromadb
+sentence-transformers

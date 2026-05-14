@@ -1,0 +1,9 @@
+{
+  "rule_id": "UDCPR_2020_11.1",
+  "element": "staircase_width",
+  "condition": {"building_type": "residential"},
+  "min_value": 1500,
+  "unit": "mm",
+  "source": "UDCPR 2020",
+  "citation": "Staircase width minimum 1500mm for residential buildings"
+}

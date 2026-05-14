@@ -1,0 +1,7 @@
+{
+  "rule_id": "ICA_2023_12",
+  "element": "notice_period_days",
+  "min_value": 30,
+  "source": "Indian Contract Act 2023",
+  "citation": "Termination notice period minimum 30 days"
+}

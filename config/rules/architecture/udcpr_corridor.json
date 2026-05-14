@@ -1,0 +1,10 @@
+{
+  "rule_id": "UDCPR_2020_6.1",
+  "element": "corridor_width",
+  "condition": {"building_type": "residential"},
+  "min_value": 1200,
+  "unit": "mm",
+  "source": "UDCPR",
+  "version": "2020",
+  "citation": "Corridor width minimum 1200mm for residential buildings in Maharashtra"
+}

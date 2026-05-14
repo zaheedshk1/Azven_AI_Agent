@@ -1,0 +1,98 @@
+[
+  {
+    "rule_id": "NBC_2016_4.2_CORRIDOR_RES",
+    "code": "4.2",
+    "title": "Residential Corridor Width",
+    "description": "Minimum width for corridors in residential buildings.",
+    "jurisdiction": "NBC",
+    "category": "Architecture",
+    "subcategory": "Circulation",
+    "conditions": {
+      "building_type": "residential"
+    },
+    "constraints": {
+      "min_width_mm": 1000
+    },
+    "recommendation": "Ensure corridors are at least 1000mm wide.",
+    "severity": "CRITICAL",
+    "source": "NBC 2016",
+    "version": "1.0",
+    "tags": ["corridor", "residential", "width"]
+  },
+  {
+    "rule_id": "NBC_2016_4.3_STAIRCASE_RES",
+    "code": "4.3",
+    "title": "Residential Staircase Width",
+    "description": "Minimum width for internal staircases in residential buildings.",
+    "jurisdiction": "NBC",
+    "category": "Architecture",
+    "subcategory": "Circulation",
+    "conditions": {
+      "building_type": "residential"
+    },
+    "constraints": {
+      "min_width_mm": 1000
+    },
+    "recommendation": "Internal staircases should be at least 1000mm wide.",
+    "severity": "CRITICAL",
+    "source": "NBC 2016",
+    "version": "1.0",
+    "tags": ["staircase", "residential", "width"]
+  },
+  {
+    "rule_id": "NBC_2016_4.8_FIRE_EXIT",
+    "code": "4.8",
+    "title": "Fire Exit Width",
+    "description": "Minimum width for fire exit doors.",
+    "jurisdiction": "NBC",
+    "category": "Fire Safety",
+    "subcategory": "Exit",
+    "conditions": {},
+    "constraints": {
+      "min_width_mm": 1000
+    },
+    "recommendation": "Fire exit doors must have a minimum width of 1000mm.",
+    "severity": "CRITICAL",
+    "source": "NBC 2016",
+    "version": "1.0",
+    "tags": ["fire safety", "exit", "width"]
+  },
+  {
+    "rule_id": "NBC_2016_8.1_VENTILATION",
+    "code": "8.1",
+    "title": "Natural Ventilation",
+    "description": "Requirement for natural ventilation in habitable rooms.",
+    "jurisdiction": "NBC",
+    "category": "Architecture",
+    "subcategory": "Environment",
+    "conditions": {
+      "room_type": "habitable"
+    },
+    "constraints": {
+      "min_window_area_ratio": 0.1
+    },
+    "recommendation": "Window area should be at least 1/10th of the floor area.",
+    "severity": "WARNING",
+    "source": "NBC 2016",
+    "version": "1.0",
+    "tags": ["ventilation", "environment", "window"]
+  },
+  {
+    "rule_id": "NBC_2016_13.2_ACCESSIBILITY_RAMP",
+    "code": "13.2",
+    "title": "Accessibility Ramp Slope",
+    "description": "Maximum slope for accessibility ramps.",
+    "jurisdiction": "NBC",
+    "category": "Accessibility",
+    "subcategory": "Ramp",
+    "conditions": {},
+    "constraints": {
+      "max_slope_ratio": 0.0833
+    },
+    "recommendation": "Ramp slope should not exceed 1:12.",
+    "severity": "CRITICAL",
+    "source": "NBC 2016",
+    "version": "1.0",
+    "tags": ["accessibility", "ramp", "slope"]
+  }
+]

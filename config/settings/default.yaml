@@ -1,0 +1,13 @@
+app:
+  name: "AI Agent Platform"
+  version: "0.1.0"
+  log_level: "INFO"
+
+storage:
+  vector_db: "chromadb"
+  path: "./data/vector_db"
+
+llm:
+  provider: "openai"
+  model: "gpt-4"
+  temperature: 0.7

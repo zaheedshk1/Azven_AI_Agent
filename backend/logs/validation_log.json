@@ -1,0 +1,17 @@
+[
+  {
+    "timestamp": "2026-05-07T18:28:28.304420",
+    "request_id": "ef4fe27f-7487-4cdc-8a4c-65838b3b429e",
+    "project_name": "Readiness Test Project",
+    "input": {
+      "corridor_width": 1000,
+      "occupancy": 100,
+      "jurisdiction": "NBC"
+    },
+    "output": {
+      "verdict": "INSUFFICIENT_DATA",
+      "recommendation": "No recommendation provided.",
+      "rules_applied": []
+    }
+  }
+]

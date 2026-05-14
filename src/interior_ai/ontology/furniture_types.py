@@ -1,0 +1,54 @@
+from enum import Enum
+
+class FurnitureCategory(str, Enum):
+    SEATING = "SEATING"
+    TABLE = "TABLE"
+    BED = "BED"
+    STORAGE = "STORAGE"
+    SURFACE = "SURFACE"
+    APPLIANCE = "APPLIANCE"
+    DECOR = "DECOR"
+    LIGHTING = "LIGHTING"
+
+class FurnitureType(str, Enum):
+    # Bedroom
+    SINGLE_BED = "SINGLE_BED"
+    DOUBLE_BED = "DOUBLE_BED"
+    KING_BED = "KING_BED"
+    SIDE_TABLE = "SIDE_TABLE"
+    WARDROBE = "WARDROBE"
+    DRESSER = "DRESSER"
+    
+    # Living
+    SOFA_3_SEATER = "SOFA_3_SEATER"
+    SOFA_2_SEATER = "SOFA_2_SEATER"
+    ARMCHAIR = "ARMCHAIR"
+    TV_UNIT = "TV_UNIT"
+    COFFEE_TABLE = "COFFEE_TABLE"
+    SIDEBOARD = "SIDEBOARD"
+    
+    # Dining
+    DINING_TABLE_4 = "DINING_TABLE_4"
+    DINING_TABLE_6 = "DINING_TABLE_6"
+    DINING_TABLE_8 = "DINING_TABLE_8"
+    DINING_CHAIR = "DINING_CHAIR"
+    CROCKERY_UNIT = "CROCKERY_UNIT"
+    
+    # Kitchen
+    REFRIGERATOR = "REFRIGERATOR"
+    COOKTOP = "COOKTOP"
+    SINK = "SINK"
+    OVEN = "OVEN"
+    DISHWASHER = "DISHWASHER"
+    KITCHEN_CABINET = "KITCHEN_CABINET"
+    
+    # Office
+    DESK = "DESK"
+    OFFICE_CHAIR = "OFFICE_CHAIR"
+    BOOKSHELF = "BOOKSHELF"
+    
+    # Toilet
+    WC = "WC"
+    WASH_BASIN = "WASH_BASIN"
+    SHOWER_UNIT = "SHOWER_UNIT"
+    BATHTUB = "BATHTUB"

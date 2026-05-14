@@ -1,0 +1,206 @@
+{
+  "nodes": [
+    {
+      "node_id": "OCCUPANCY",
+      "node_type": "CONCEPT",
+      "name": "Occupancy Type",
+      "description": "The use or intended use of a building or part thereof for the shelter or support of persons, animals or property.",
+      "metadata": {},
+      "tags": ["core", "nbc", "udcpr"]
+    },
+    {
+      "node_id": "FIRE_SAFETY",
+      "node_type": "DOMAIN",
+      "name": "Fire and Life Safety",
+      "description": "Requirements for fire prevention, life safety in relation to fire and fire protection of buildings.",
+      "metadata": {},
+      "tags": ["safety", "nbc"]
+    },
+    {
+      "node_id": "CORRIDOR",
+      "node_type": "ELEMENT",
+      "name": "Corridor",
+      "description": "A common passage or circulation space within a building.",
+      "metadata": {},
+      "tags": ["circulation", "elements"]
+    },
+    {
+      "node_id": "STAIRCASE",
+      "node_type": "ELEMENT",
+      "name": "Staircase",
+      "description": "A flight of stairs or a series of flights of stairs with the necessary landings and platforms.",
+      "metadata": {},
+      "tags": ["circulation", "egress"]
+    },
+    {
+      "node_id": "ACCESSIBILITY",
+      "node_type": "CONCEPT",
+      "name": "Universal Accessibility",
+      "description": "Provisions to ensure buildings are accessible to and usable by persons with disabilities.",
+      "metadata": {},
+      "tags": ["core", "inclusion"]
+    },
+    {
+      "node_id": "VENTILATION",
+      "node_type": "CONCEPT",
+      "name": "Ventilation",
+      "description": "Supply of outside air into, or the removal of inside air from an enclosed space.",
+      "metadata": {},
+      "tags": ["health", "comfort"]
+    },
+    {
+      "node_id": "EVACUATION",
+      "node_type": "PROCESS",
+      "name": "Evacuation Procedure",
+      "description": "The process of leaving a building safely during an emergency.",
+      "metadata": {},
+      "tags": ["safety", "emergency"]
+    },
+    {
+      "node_id": "RAMP",
+      "node_type": "ELEMENT",
+      "name": "Ramp",
+      "description": "An inclined surface used for access between different levels.",
+      "metadata": {},
+      "tags": ["accessibility", "elements"]
+    },
+    {
+      "node_id": "WINDOW",
+      "node_type": "ELEMENT",
+      "name": "Window",
+      "description": "An opening in a wall or roof of a building to provide light and ventilation.",
+      "metadata": {},
+      "tags": ["ventilation", "lighting"]
+    },
+    {
+      "node_id": "EXIT_WIDTH",
+      "node_type": "SPECIFICATION",
+      "name": "Minimum Exit Width",
+      "description": "The required width for exit doors and passages based on occupancy.",
+      "metadata": {},
+      "tags": ["specification", "fire_safety"]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "rel1",
+      "source_node": "OCCUPANCY",
+      "target_node": "CORRIDOR",
+      "relationship_type": "AFFECTS",
+      "description": "Occupancy type determines the required width and design of corridors.",
+      "weight": 1.0
+    },
+    {
+      "relationship_id": "rel2",
+      "source_node": "OCCUPANCY",
+      "target_node": "FIRE_SAFETY",
+      "relationship_type": "AFFECTS",
+      "description": "Fire safety requirements vary based on the occupancy classification.",
+      "weight": 1.0
+    },
+    {
+      "relationship_id": "rel3",
+      "source_node": "FIRE_SAFETY",
+      "target_node": "STAIRCASE",
+      "relationship_type": "DEPENDS_ON",
+      "description": "Staircase design must comply with fire safety standards for evacuation.",
+      "weight": 1.0
+    },
+    {
+      "relationship_id": "rel4",
+      "source_node": "ACCESSIBILITY",
+      "target_node": "RAMP",
+      "relationship_type": "REQUIRES",
+      "description": "Universal accessibility mandates the provision of ramps where level changes occur.",
+      "weight": 1.0
+    },
+    {
+      "relationship_id": "rel5",
+      "source_node": "VENTILATION",
+      "target_node": "WINDOW",
+      "relationship_type": "RELATED_TO",
+      "description": "Natural ventilation is primarily achieved through windows.",
+      "weight": 0.8
+    },
+    {
+      "relationship_id": "rel6",
+      "source_node": "EVACUATION",
+      "target_node": "FIRE_SAFETY",
+      "relationship_type": "DEPENDS_ON",
+      "description": "Effective evacuation depends on fire safety infrastructure.",
+      "weight": 1.0
+    },
+    {
+      "relationship_id": "rel7",
+      "source_node": "STAIRCASE",
+      "target_node": "EVACUATION",
+      "relationship_type": "AFFECTS",
+      "description": "Staircase width and location directly impact evacuation efficiency.",
+      "weight": 1.0
+    },
+    {
+      "relationship_id": "rel8",
+      "source_node": "OCCUPANCY",
+      "target_node": "EXIT_WIDTH",
+      "relationship_type": "AFFECTS",
+      "description": "Higher occupancy loads require greater exit widths.",
+      "weight": 1.0
+    },
+    {
+      "relationship_id": "rel9",
+      "source_node": "EXIT_WIDTH",
+      "target_node": "FIRE_SAFETY",
+      "relationship_type": "RELATED_TO",
+      "description": "Exit width is a key component of fire safety and life safety codes.",
+      "weight": 0.9
+    },
+    {
+      "relationship_id": "rel10",
+      "source_node": "ACCESSIBILITY",
+      "target_node": "CORRIDOR",
+      "relationship_type": "AFFECTS",
+      "description": "Accessibility standards define minimum clear widths for corridors.",
+      "weight": 0.9
+    },
+    {
+      "relationship_id": "rel11",
+      "source_node": "FIRE_SAFETY",
+      "target_node": "EVACUATION",
+      "relationship_type": "REQUIRES",
+      "description": "Fire safety codes require a documented evacuation plan.",
+      "weight": 1.0
+    },
+    {
+      "relationship_id": "rel12",
+      "source_node": "STAIRCASE",
+      "target_node": "FIRE_SAFETY",
+      "relationship_type": "RELATED_TO",
+      "description": "Fire-rated enclosures for staircases are a fire safety requirement.",
+      "weight": 0.8
+    },
+    {
+      "relationship_id": "rel13",
+      "source_node": "WINDOW",
+      "target_node": "ACCESSIBILITY",
+      "relationship_type": "AFFECTS",
+      "description": "Window sill heights and opening mechanisms affect accessibility for all users.",
+      "weight": 0.7
+    },
+    {
+      "relationship_id": "rel14",
+      "source_node": "RAMP",
+      "target_node": "EVACUATION",
+      "relationship_type": "RELATED_TO",
+      "description": "Ramps serve as alternative egress routes during evacuation for some users.",
+      "weight": 0.8
+    },
+    {
+      "relationship_id": "rel15",
+      "source_node": "CORRIDOR",
+      "target_node": "FIRE_SAFETY",
+      "relationship_type": "CONFLICTS_WITH",
+      "description": "Obstructions in corridors conflict with fire safety egress requirements.",
+      "weight": 0.5
+    }
+  ]
+}

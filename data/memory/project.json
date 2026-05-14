@@ -1,0 +1,169 @@
+[
+  {
+    "record_id": "REC_78bffd26",
+    "category": "PROJECT",
+    "priority": "MEDIUM",
+    "project_id": "PRJ_TEST_001",
+    "workflow_id": null,
+    "timestamp": "2026-05-10 03:31:58.572227",
+    "data": {
+      "event_type": "ROOM_ADDED",
+      "details": {
+        "room_name": "Living Room",
+        "area": 25.0
+      }
+    },
+    "metadata": {}
+  },
+  {
+    "record_id": "REC_f7b71ff0",
+    "category": "PROJECT",
+    "priority": "MEDIUM",
+    "project_id": "PRJ_QUERY_001",
+    "workflow_id": null,
+    "timestamp": "2026-05-10 03:31:58.607111",
+    "data": {
+      "note": "initial sketch"
+    },
+    "metadata": {}
+  },
+  {
+    "record_id": "REC_fdab1fe5",
+    "category": "PROJECT",
+    "priority": "MEDIUM",
+    "project_id": "PRJ_SNAP_001",
+    "workflow_id": null,
+    "timestamp": "2026-05-10 03:31:58.630546",
+    "data": {
+      "snapshot_id": "SNAP_949af37d",
+      "snapshot": {
+        "snapshot_id": "SNAP_949af37d",
+        "project_id": "PRJ_SNAP_001",
+        "timestamp": "2026-05-10 03:31:58.630503",
+        "state": {
+          "PROJECT": [],
+          "WORKFLOW": [],
+          "REASONING": [],
+          "COMPLIANCE": [],
+          "BIM": [
+            {
+              "record_id": "REC_bcdb2f6f",
+              "category": "BIM",
+              "priority": "MEDIUM",
+              "project_id": "PRJ_SNAP_001",
+              "workflow_id": null,
+              "timestamp": "2026-05-10 03:31:58.622811",
+              "data": {
+                "element": "Wall_1"
+              },
+              "metadata": {}
+            }
+          ],
+          "OPTIMIZATION": [],
+          "CORRECTION": [],
+          "COLLABORATION": [],
+          "TRACE": []
+        }
+      }
+    },
+    "metadata": {
+      "is_snapshot": true
+    }
+  },
+  {
+    "record_id": "REC_2b500f0b",
+    "category": "PROJECT",
+    "priority": "MEDIUM",
+    "project_id": "PRJ_VAL",
+    "workflow_id": "NON_EXISTENT_WF",
+    "timestamp": "2026-05-10 03:31:58.632582",
+    "data": {
+      "data": "test"
+    },
+    "metadata": {}
+  },
+  {
+    "record_id": "REC_8e88edee",
+    "category": "PROJECT",
+    "priority": "CRITICAL",
+    "project_id": "AUTON_PRJ_001",
+    "workflow_id": null,
+    "timestamp": "2026-05-10 03:36:32.766834",
+    "data": {
+      "recommendations": [
+        {
+          "category": "SPATIAL_COMPLIANCE",
+          "description": "Increase primary corridor width to 1200mm.",
+          "rationale": "Required to resolve NBC egress width violation detected during validation.",
+          "priority": "CRITICAL"
+        },
+        {
+          "category": "SAFETY_OPTIMIZATION",
+          "description": "Relocate stair core to minimize dead-end travel distances.",
+          "rationale": "BIM cognition identified evacuation bottlenecks in the current layout.",
+          "priority": "HIGH"
+        }
+      ],
+      "risks": [
+        {
+          "risk_type": "FIRE_SAFETY",
+          "severity": "CRITICAL",
+          "description": "High-density occupancy exceeds current exit capacity.",
+          "affected_systems": [
+            "EGRESS",
+            "ARCHITECTURE"
+          ]
+        }
+      ],
+      "cost_impact": "MEDIUM",
+      "traces": [
+        "Compliance failure triggered spatial redesign recommendation.",
+        "BIM occupancy intelligence identified fire safety risks."
+      ],
+      "confidence": 0.92
+    },
+    "metadata": {}
+  },
+  {
+    "record_id": "REC_1dc7a224",
+    "category": "PROJECT",
+    "priority": "CRITICAL",
+    "project_id": "OPT_PRJ_002",
+    "workflow_id": null,
+    "timestamp": "2026-05-10 03:36:32.770083",
+    "data": {
+      "recommendations": [
+        {
+          "category": "SPATIAL_COMPLIANCE",
+          "description": "Increase primary corridor width to 1200mm.",
+          "rationale": "Required to resolve NBC egress width violation detected during validation.",
+          "priority": "CRITICAL"
+        },
+        {
+          "category": "SAFETY_OPTIMIZATION",
+          "description": "Relocate stair core to minimize dead-end travel distances.",
+          "rationale": "BIM cognition identified evacuation bottlenecks in the current layout.",
+          "priority": "HIGH"
+        }
+      ],
+      "risks": [
+        {
+          "risk_type": "FIRE_SAFETY",
+          "severity": "CRITICAL",
+          "description": "High-density occupancy exceeds current exit capacity.",
+          "affected_systems": [
+            "EGRESS",
+            "ARCHITECTURE"
+          ]
+        }
+      ],
+      "cost_impact": "MEDIUM",
+      "traces": [
+        "Compliance failure triggered spatial redesign recommendation.",
+        "BIM occupancy intelligence identified fire safety risks."
+      ],
+      "confidence": 0.92
+    },
+    "metadata": {}
+  }
+]

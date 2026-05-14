@@ -1,0 +1,14 @@
+{
+  "integrity_score": 1.0,
+  "validated_rules_count": 5,
+  "duplicates_count": 0,
+  "conflicts_count": 0,
+  "resolved_conflicts_count": 0,
+  "invalid_sources_count": 0,
+  "scan_timestamp": "2026-05-07 21:35:58.191492",
+  "certified": true,
+  "details": {
+    "conflicts": [],
+    "issues": []
+  }
+}

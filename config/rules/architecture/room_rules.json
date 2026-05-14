@@ -1,0 +1,22 @@
+[
+    {
+        "rule_id": "residential_bedroom_area",
+        "element": "room_area",
+        "min_value": 9.5,
+        "unit": "sqm",
+        "condition": {"type": "BEDROOM"},
+        "source": "NBC",
+        "section": "Habitable Rooms",
+        "citation": "NBC 2016 Part 3"
+    },
+    {
+        "rule_id": "residential_habitable_width",
+        "element": "room_width",
+        "min_value": 2400,
+        "unit": "mm",
+        "condition": {},
+        "source": "NBC",
+        "section": "Habitable Rooms",
+        "citation": "NBC 2016 Part 3"
+    }
+]

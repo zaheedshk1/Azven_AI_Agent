@@ -1,0 +1,7 @@
+{
+  "rule_id": "FIN_BUDGET_001",
+  "element": "cost_vs_budget",
+  "condition": "estimated_cost must be <= project_budget",
+  "source": "Standard Financial Compliance",
+  "citation": "Project estimated cost should not exceed approved budget"
+}

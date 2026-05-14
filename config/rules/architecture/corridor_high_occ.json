@@ -1,0 +1,12 @@
+{
+  "rule_id": "NBC_2016_4.2_HIGH_OCCUPANCY",
+  "element": "corridor_width",
+  "condition": {
+    "building_type": "residential",
+    "min_occupancy": 101
+  },
+  "min_value": 1200,
+  "unit": "mm",
+  "source": "NBC 2016 Section 4.2 (High Occupancy)",
+  "citation": "Corridor width minimum 1200mm for residential buildings with occupancy > 100"
+}

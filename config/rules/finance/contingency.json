@@ -1,0 +1,8 @@
+{
+  "rule_id": "FIN_CONT_001",
+  "element": "contingency_percent",
+  "min_value": 5,
+  "max_value": 15,
+  "source": "Industry Standard",
+  "citation": "Contingency should be between 5% and 15% of project cost"
+}

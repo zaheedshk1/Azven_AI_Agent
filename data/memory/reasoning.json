@@ -1,0 +1,40 @@
+[
+  {
+    "record_id": "REC_c47bf7cc",
+    "category": "REASONING",
+    "priority": "HIGH",
+    "project_id": "AUTON_PRJ_001",
+    "workflow_id": null,
+    "timestamp": "2026-05-10 03:36:32.767782",
+    "data": {
+      "decision_id": "DEC_8a62fe32",
+      "agent_id": "ArchitectureDecisionEngine",
+      "reasoning_chain": [
+        "Applied critical recommendation to resolve validation failure."
+      ],
+      "rule_source": null,
+      "outcome": "IMPLEMENTED: Increase primary corridor width to 1200mm.",
+      "impact": "High: Ensures minimum legal compliance."
+    },
+    "metadata": {}
+  },
+  {
+    "record_id": "REC_7a9fe8df",
+    "category": "REASONING",
+    "priority": "HIGH",
+    "project_id": "OPT_PRJ_002",
+    "workflow_id": null,
+    "timestamp": "2026-05-10 03:36:32.778805",
+    "data": {
+      "decision_id": "DEC_c975f2ab",
+      "agent_id": "ArchitectureDecisionEngine",
+      "reasoning_chain": [
+        "Applied critical recommendation to resolve validation failure."
+      ],
+      "rule_source": null,
+      "outcome": "IMPLEMENTED: Increase primary corridor width to 1200mm.",
+      "impact": "High: Ensures minimum legal compliance."
+    },
+    "metadata": {}
+  }
+]

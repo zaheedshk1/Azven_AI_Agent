@@ -1,0 +1,494 @@
+{
+  "b56d2284-1f09-45ee-88fa-eaa0af348224": {
+    "memory_id": "b56d2284-1f09-45ee-88fa-eaa0af348224",
+    "knowledge_type": "RULE",
+    "source": "NBC 2016",
+    "version": "1.0.4",
+    "checksum": "391a1f27d7d983f0cca5f671bc94eaaa5714b9672ce457e7ee8f94f66c9e70b8",
+    "created_at": "2026-05-07 21:12:51.668634",
+    "updated_at": "2026-05-07 21:35:58.171143",
+    "embedding_refs": [
+      "502bd01d-e984-4124-a0b3-c878e345e8ec"
+    ],
+    "graph_refs": [],
+    "metadata": {
+      "rule_id": "NBC_2016_4.2_CORRIDOR_RES",
+      "rule_data": {
+        "rule_id": "NBC_2016_4.2_CORRIDOR_RES",
+        "code": "4.2",
+        "title": "Residential Corridor Width",
+        "description": "Minimum width for corridors in residential buildings.",
+        "jurisdiction": "NBC",
+        "category": "Architecture",
+        "subcategory": "Circulation",
+        "conditions": {
+          "building_type": "residential"
+        },
+        "constraints": {
+          "min_width_mm": 1000
+        },
+        "recommendation": "Ensure corridors are at least 1000mm wide.",
+        "severity": "CRITICAL",
+        "source": "NBC 2016",
+        "version": "1.0",
+        "tags": [
+          "corridor",
+          "residential",
+          "width"
+        ],
+        "created_at": "2026-05-08 03:05:33.547729"
+      }
+    }
+  },
+  "7ad36891-5b2e-4de4-b9d3-8d858c5b425d": {
+    "memory_id": "7ad36891-5b2e-4de4-b9d3-8d858c5b425d",
+    "knowledge_type": "RULE",
+    "source": "NBC 2016",
+    "version": "1.0.4",
+    "checksum": "bbb96cab1f0405ddbc7c12f3d44909a111c6e5ec95821010fb373ce5466aa9a1",
+    "created_at": "2026-05-07 21:12:51.669824",
+    "updated_at": "2026-05-07 21:35:58.173169",
+    "embedding_refs": [
+      "606bf2db-ad2b-4f63-a600-907de41b9998"
+    ],
+    "graph_refs": [],
+    "metadata": {
+      "rule_id": "NBC_2016_4.3_STAIRCASE_RES",
+      "rule_data": {
+        "rule_id": "NBC_2016_4.3_STAIRCASE_RES",
+        "code": "4.3",
+        "title": "Residential Staircase Width",
+        "description": "Minimum width for internal staircases in residential buildings.",
+        "jurisdiction": "NBC",
+        "category": "Architecture",
+        "subcategory": "Circulation",
+        "conditions": {
+          "building_type": "residential"
+        },
+        "constraints": {
+          "min_width_mm": 1000
+        },
+        "recommendation": "Internal staircases should be at least 1000mm wide.",
+        "severity": "CRITICAL",
+        "source": "NBC 2016",
+        "version": "1.0",
+        "tags": [
+          "staircase",
+          "residential",
+          "width"
+        ],
+        "created_at": "2026-05-08 03:05:33.547738"
+      }
+    }
+  },
+  "720faa0b-f0ca-41b8-8e53-8193a6668026": {
+    "memory_id": "720faa0b-f0ca-41b8-8e53-8193a6668026",
+    "knowledge_type": "RULE",
+    "source": "NBC 2016",
+    "version": "1.0.4",
+    "checksum": "2513018c56f847c333d580c8adf601b04e04287b12afd898d4a4152f38715d80",
+    "created_at": "2026-05-07 21:12:51.671118",
+    "updated_at": "2026-05-07 21:35:58.175024",
+    "embedding_refs": [
+      "c9cb7e57-7015-4228-90b1-c25177fca413"
+    ],
+    "graph_refs": [],
+    "metadata": {
+      "rule_id": "NBC_2016_4.8_FIRE_EXIT",
+      "rule_data": {
+        "rule_id": "NBC_2016_4.8_FIRE_EXIT",
+        "code": "4.8",
+        "title": "Fire Exit Width",
+        "description": "Minimum width for fire exit doors.",
+        "jurisdiction": "NBC",
+        "category": "Fire Safety",
+        "subcategory": "Exit",
+        "conditions": {},
+        "constraints": {
+          "min_width_mm": 1000
+        },
+        "recommendation": "Fire exit doors must have a minimum width of 1000mm.",
+        "severity": "CRITICAL",
+        "source": "NBC 2016",
+        "version": "1.0",
+        "tags": [
+          "fire safety",
+          "exit",
+          "width"
+        ],
+        "created_at": "2026-05-08 03:05:33.547743"
+      }
+    }
+  },
+  "fa4dd9ca-fcff-41b7-8d53-9dd7dfb2b1f9": {
+    "memory_id": "fa4dd9ca-fcff-41b7-8d53-9dd7dfb2b1f9",
+    "knowledge_type": "RULE",
+    "source": "NBC 2016",
+    "version": "1.0.4",
+    "checksum": "0145cdf4453572b66701d6f33ae213a82db168f1a3ed4e7adece621535aebdb2",
+    "created_at": "2026-05-07 21:12:51.672320",
+    "updated_at": "2026-05-07 21:35:58.176869",
+    "embedding_refs": [
+      "4b63676d-cae0-49b8-a988-392b05eaad46"
+    ],
+    "graph_refs": [],
+    "metadata": {
+      "rule_id": "NBC_2016_8.1_VENTILATION",
+      "rule_data": {
+        "rule_id": "NBC_2016_8.1_VENTILATION",
+        "code": "8.1",
+        "title": "Natural Ventilation",
+        "description": "Requirement for natural ventilation in habitable rooms.",
+        "jurisdiction": "NBC",
+        "category": "Architecture",
+        "subcategory": "Environment",
+        "conditions": {
+          "room_type": "habitable"
+        },
+        "constraints": {
+          "min_window_area_ratio": 0.1
+        },
+        "recommendation": "Window area should be at least 1/10th of the floor area.",
+        "severity": "WARNING",
+        "source": "NBC 2016",
+        "version": "1.0",
+        "tags": [
+          "ventilation",
+          "environment",
+          "window"
+        ],
+        "created_at": "2026-05-08 03:05:33.547747"
+      }
+    }
+  },
+  "7a56f5c7-06d9-4e61-b658-ceeda2211ddf": {
+    "memory_id": "7a56f5c7-06d9-4e61-b658-ceeda2211ddf",
+    "knowledge_type": "RULE",
+    "source": "NBC 2016",
+    "version": "1.0.4",
+    "checksum": "00c56905817e26623ef716efb7c9fa6fca6f11d9d41a66eecab1513a47d0a739",
+    "created_at": "2026-05-07 21:12:51.673223",
+    "updated_at": "2026-05-07 21:35:58.178709",
+    "embedding_refs": [
+      "467f2ecd-638d-410a-b6a2-1600bb9728af"
+    ],
+    "graph_refs": [],
+    "metadata": {
+      "rule_id": "NBC_2016_13.2_ACCESSIBILITY_RAMP",
+      "rule_data": {
+        "rule_id": "NBC_2016_13.2_ACCESSIBILITY_RAMP",
+        "code": "13.2",
+        "title": "Accessibility Ramp Slope",
+        "description": "Maximum slope for accessibility ramps.",
+        "jurisdiction": "NBC",
+        "category": "Accessibility",
+        "subcategory": "Ramp",
+        "conditions": {},
+        "constraints": {
+          "max_slope_ratio": 0.0833
+        },
+        "recommendation": "Ramp slope should not exceed 1:12.",
+        "severity": "CRITICAL",
+        "source": "NBC 2016",
+        "version": "1.0",
+        "tags": [
+          "accessibility",
+          "ramp",
+          "slope"
+        ],
+        "created_at": "2026-05-08 03:05:33.547750"
+      }
+    }
+  },
+  "262e7961-53ea-4b94-ab6f-2c530afd7873": {
+    "memory_id": "262e7961-53ea-4b94-ab6f-2c530afd7873",
+    "knowledge_type": "CONCEPT",
+    "source": "semantic_graph",
+    "version": "1.0.0",
+    "checksum": "1d93b402bb4a66974f69f0e6291cd3386c7808c5a28a31a2aab7288f6e7ebb99",
+    "created_at": "2026-05-07 21:12:51.674149",
+    "updated_at": "2026-05-07 21:12:51.674153",
+    "embedding_refs": [
+      "4e85bf22-ce24-44ed-bddc-7b7a42540482"
+    ],
+    "graph_refs": [
+      "OCCUPANCY"
+    ],
+    "metadata": {
+      "node_id": "OCCUPANCY",
+      "node_data": {
+        "node_id": "OCCUPANCY",
+        "node_type": "CONCEPT",
+        "name": "Occupancy Type",
+        "description": "The use or intended use of a building or part thereof for the shelter or support of persons, animals or property.",
+        "metadata": {},
+        "tags": [
+          "core",
+          "nbc",
+          "udcpr"
+        ]
+      }
+    }
+  },
+  "ab45b98a-b9ab-4aa8-9f88-5acd70febeb7": {
+    "memory_id": "ab45b98a-b9ab-4aa8-9f88-5acd70febeb7",
+    "knowledge_type": "CONCEPT",
+    "source": "semantic_graph",
+    "version": "1.0.0",
+    "checksum": "e1e64f9978331b0440ac9227cf0b8d9afa76fd3f96c2e59354f4893d0b0ce892",
+    "created_at": "2026-05-07 21:12:51.675135",
+    "updated_at": "2026-05-07 21:12:51.675138",
+    "embedding_refs": [
+      "bedd3029-d5a0-4b04-a729-28452148bc5c"
+    ],
+    "graph_refs": [
+      "FIRE_SAFETY"
+    ],
+    "metadata": {
+      "node_id": "FIRE_SAFETY",
+      "node_data": {
+        "node_id": "FIRE_SAFETY",
+        "node_type": "DOMAIN",
+        "name": "Fire and Life Safety",
+        "description": "Requirements for fire prevention, life safety in relation to fire and fire protection of buildings.",
+        "metadata": {},
+        "tags": [
+          "safety",
+          "nbc"
+        ]
+      }
+    }
+  },
+  "a9f340e5-cc02-436e-b6ba-ec1e89265561": {
+    "memory_id": "a9f340e5-cc02-436e-b6ba-ec1e89265561",
+    "knowledge_type": "CONCEPT",
+    "source": "semantic_graph",
+    "version": "1.0.0",
+    "checksum": "d10467bf9f3d361d73826c27047f9cfb74b1f2a45b3599bd6fc48f1c28723038",
+    "created_at": "2026-05-07 21:12:51.676147",
+    "updated_at": "2026-05-07 21:12:51.676150",
+    "embedding_refs": [
+      "d44deb66-ff53-429c-8ec6-9ad4f658674e"
+    ],
+    "graph_refs": [
+      "CORRIDOR"
+    ],
+    "metadata": {
+      "node_id": "CORRIDOR",
+      "node_data": {
+        "node_id": "CORRIDOR",
+        "node_type": "ELEMENT",
+        "name": "Corridor",
+        "description": "A common passage or circulation space within a building.",
+        "metadata": {},
+        "tags": [
+          "circulation",
+          "elements"
+        ]
+      }
+    }
+  },
+  "c3e65aeb-dbb7-4f98-86fc-e7ec7e027b95": {
+    "memory_id": "c3e65aeb-dbb7-4f98-86fc-e7ec7e027b95",
+    "knowledge_type": "CONCEPT",
+    "source": "semantic_graph",
+    "version": "1.0.0",
+    "checksum": "4915eadc05fee13dff8ad5599873ce49764a576807a12017fb97e3684bcbb228",
+    "created_at": "2026-05-07 21:12:51.677319",
+    "updated_at": "2026-05-07 21:12:51.677322",
+    "embedding_refs": [
+      "0dc92ad3-e6cd-436d-8e18-534d01e8ef2d"
+    ],
+    "graph_refs": [
+      "STAIRCASE"
+    ],
+    "metadata": {
+      "node_id": "STAIRCASE",
+      "node_data": {
+        "node_id": "STAIRCASE",
+        "node_type": "ELEMENT",
+        "name": "Staircase",
+        "description": "A flight of stairs or a series of flights of stairs with the necessary landings and platforms.",
+        "metadata": {},
+        "tags": [
+          "circulation",
+          "egress"
+        ]
+      }
+    }
+  },
+  "447f818f-dcc7-4f12-83dd-b481e85022a1": {
+    "memory_id": "447f818f-dcc7-4f12-83dd-b481e85022a1",
+    "knowledge_type": "CONCEPT",
+    "source": "semantic_graph",
+    "version": "1.0.0",
+    "checksum": "d1377a78f18771e59448042ff7b96f4b6064bac3714043b563a9d24a23fb52da",
+    "created_at": "2026-05-07 21:12:51.678712",
+    "updated_at": "2026-05-07 21:12:51.678715",
+    "embedding_refs": [
+      "a13b12ac-8ae8-4f23-b58c-90afeb899d9f"
+    ],
+    "graph_refs": [
+      "ACCESSIBILITY"
+    ],
+    "metadata": {
+      "node_id": "ACCESSIBILITY",
+      "node_data": {
+        "node_id": "ACCESSIBILITY",
+        "node_type": "CONCEPT",
+        "name": "Universal Accessibility",
+        "description": "Provisions to ensure buildings are accessible to and usable by persons with disabilities.",
+        "metadata": {},
+        "tags": [
+          "core",
+          "inclusion"
+        ]
+      }
+    }
+  },
+  "e158ff31-4bc9-49f9-ab18-c1e20c1fbb44": {
+    "memory_id": "e158ff31-4bc9-49f9-ab18-c1e20c1fbb44",
+    "knowledge_type": "CONCEPT",
+    "source": "semantic_graph",
+    "version": "1.0.0",
+    "checksum": "092f971ec96316f4ace0de24a673f139d756bca7ae2bc0eb7d4966724226cf84",
+    "created_at": "2026-05-07 21:12:51.680138",
+    "updated_at": "2026-05-07 21:12:51.680141",
+    "embedding_refs": [
+      "06dffbdf-7c3c-4da8-93f3-d13039ad9f66"
+    ],
+    "graph_refs": [
+      "VENTILATION"
+    ],
+    "metadata": {
+      "node_id": "VENTILATION",
+      "node_data": {
+        "node_id": "VENTILATION",
+        "node_type": "CONCEPT",
+        "name": "Ventilation",
+        "description": "Supply of outside air into, or the removal of inside air from an enclosed space.",
+        "metadata": {},
+        "tags": [
+          "health",
+          "comfort"
+        ]
+      }
+    }
+  },
+  "cc7fad14-f23c-4b0e-9995-c1f4a0f5fb14": {
+    "memory_id": "cc7fad14-f23c-4b0e-9995-c1f4a0f5fb14",
+    "knowledge_type": "CONCEPT",
+    "source": "semantic_graph",
+    "version": "1.0.0",
+    "checksum": "cdac1744a3f4465fa002c1e908362ab14483b36e7c72690b772fd504e0718aec",
+    "created_at": "2026-05-07 21:12:51.681549",
+    "updated_at": "2026-05-07 21:12:51.681552",
+    "embedding_refs": [
+      "ebc7b00a-295b-4921-a151-7f008ce8bbff"
+    ],
+    "graph_refs": [
+      "EVACUATION"
+    ],
+    "metadata": {
+      "node_id": "EVACUATION",
+      "node_data": {
+        "node_id": "EVACUATION",
+        "node_type": "PROCESS",
+        "name": "Evacuation Procedure",
+        "description": "The process of leaving a building safely during an emergency.",
+        "metadata": {},
+        "tags": [
+          "safety",
+          "emergency"
+        ]
+      }
+    }
+  },
+  "53522b14-d2a4-448e-a443-13a725cd892f": {
+    "memory_id": "53522b14-d2a4-448e-a443-13a725cd892f",
+    "knowledge_type": "CONCEPT",
+    "source": "semantic_graph",
+    "version": "1.0.0",
+    "checksum": "b7cad14be257b332294e4d0d7b773d332b1cd67a592e54b78dfef1a1ba0f19f1",
+    "created_at": "2026-05-07 21:12:51.683045",
+    "updated_at": "2026-05-07 21:12:51.683048",
+    "embedding_refs": [
+      "0f2a230e-f57d-4a98-8788-7080a1e17f75"
+    ],
+    "graph_refs": [
+      "RAMP"
+    ],
+    "metadata": {
+      "node_id": "RAMP",
+      "node_data": {
+        "node_id": "RAMP",
+        "node_type": "ELEMENT",
+        "name": "Ramp",
+        "description": "An inclined surface used for access between different levels.",
+        "metadata": {},
+        "tags": [
+          "accessibility",
+          "elements"
+        ]
+      }
+    }
+  },
+  "17de9509-e50a-461c-ad83-dddd05d84c54": {
+    "memory_id": "17de9509-e50a-461c-ad83-dddd05d84c54",
+    "knowledge_type": "CONCEPT",
+    "source": "semantic_graph",
+    "version": "1.0.0",
+    "checksum": "c208f9e5c2632ff93b075740084857ef7ecbc7170a1e58e2d47d81ed453691bd",
+    "created_at": "2026-05-07 21:12:51.684586",
+    "updated_at": "2026-05-07 21:12:51.684589",
+    "embedding_refs": [
+      "3ca598d4-445a-4b4c-9040-86357e8cfea5"
+    ],
+    "graph_refs": [
+      "WINDOW"
+    ],
+    "metadata": {
+      "node_id": "WINDOW",
+      "node_data": {
+        "node_id": "WINDOW",
+        "node_type": "ELEMENT",
+        "name": "Window",
+        "description": "An opening in a wall or roof of a building to provide light and ventilation.",
+        "metadata": {},
+        "tags": [
+          "ventilation",
+          "lighting"
+        ]
+      }
+    }
+  },
+  "abea9175-9077-4cce-973b-305e10d99498": {
+    "memory_id": "abea9175-9077-4cce-973b-305e10d99498",
+    "knowledge_type": "CONCEPT",
+    "source": "semantic_graph",
+    "version": "1.0.0",
+    "checksum": "ae6707ef3bb4738546eb50d99f02bcfcf2ebea60a467d3fced7d252a2e99b618",
+    "created_at": "2026-05-07 21:12:51.686171",
+    "updated_at": "2026-05-07 21:12:51.686174",
+    "embedding_refs": [
+      "c1535aa0-e54b-443a-9405-d9f577126d5c"
+    ],
+    "graph_refs": [
+      "EXIT_WIDTH"
+    ],
+    "metadata": {
+      "node_id": "EXIT_WIDTH",
+      "node_data": {
+        "node_id": "EXIT_WIDTH",
+        "node_type": "SPECIFICATION",
+        "name": "Minimum Exit Width",
+        "description": "The required width for exit doors and passages based on occupancy.",
+        "metadata": {},
+        "tags": [
+          "specification",
+          "fire_safety"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "project_id": "API_P1",
+    "recommendations": [
+      {
+        "recommendation_id": "4070b999-43f2-43e0-8b05-0a45c393636f",
+        "type": "FIX",
+        "action": "Increase par from 1 to minimum 2.",
+        "reason": "Required by code standard R1",
+        "priority": "CRITICAL",
+        "safety_priority_level": 1,
+        "confidence_score": 0.95,
+        "historical_success_rate": 1.0,
+        "impact_metrics": {},
+        "rules_triggered": [
+          "R1"
+        ],
+        "explanation": "Recommended action: Increase par from 1 to minimum 2.. This was suggested because: Required by code standard R1. It resolves issues related to: R1."
+      },
+      {
+        "recommendation_id": "dfdbbdee-acaf-4c68-aa42-1d46b7b70739",
+        "type": "OPTIMIZATION",
+        "action": "Reduce corridor dead zones and redundant turns.",
+        "reason": "Increased usable carpet area and improved flow.",
+        "priority": "MEDIUM",
+        "safety_priority_level": 5,
+        "confidence_score": 0.5,
+        "historical_success_rate": 0.0,
+        "impact_metrics": {},
+        "rules_triggered": [],
+        "explanation": "Recommended action: Reduce corridor dead zones and redundant turns.. This was suggested because: Increased usable carpet area and improved flow.. "
+      }
+    ],
+    "total_count": 2,
+    "generated_at": "2026-05-07 22:55:23.356876"
+  },
+  {
+    "project_id": "API_P1",
+    "recommendations": [
+      {
+        "recommendation_id": "b28dd599-afa1-44a9-914f-aa19a8b29c0f",
+        "type": "FIX",
+        "action": "Increase par from 1 to minimum 2.",
+        "reason": "Required by code standard R1",
+        "priority": "CRITICAL",
+        "safety_priority_level": 1,
+        "confidence_score": 0.95,
+        "historical_success_rate": 1.0,
+        "impact_metrics": {},
+        "rules_triggered": [
+          "R1"
+        ],
+        "explanation": "Recommended action: Increase par from 1 to minimum 2.. This was suggested because: Required by code standard R1. It resolves issues related to: R1."
+      },
+      {
+        "recommendation_id": "ba1bbe99-b387-4f3b-9e05-ea98951af827",
+        "type": "OPTIMIZATION",
+        "action": "Reduce corridor dead zones and redundant turns.",
+        "reason": "Increased usable carpet area and improved flow.",
+        "priority": "MEDIUM",
+        "safety_priority_level": 5,
+        "confidence_score": 0.5,
+        "historical_success_rate": 0.0,
+        "impact_metrics": {},
+        "rules_triggered": [],
+        "explanation": "Recommended action: Reduce corridor dead zones and redundant turns.. This was suggested because: Increased usable carpet area and improved flow.. "
+      }
+    ],
+    "total_count": 2,
+    "generated_at": "2026-05-07 22:56:23.295933"
+  }
+]

@@ -1,0 +1,9 @@
+{
+    "context": {
+        "project_name": "Phase 14 Test Project",
+        "building_type": "residential",
+        "jurisdiction": "NBC",
+        "occupancy": 120
+    },
+    "items": ["corridor width 1100mm"]
+}

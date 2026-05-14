@@ -1,0 +1,17 @@
+[
+  {
+    "record_id": "REC_85cd23ca",
+    "category": "WORKFLOW",
+    "priority": "MEDIUM",
+    "project_id": "PRJ_TEST_001",
+    "workflow_id": "WF_TEST_001",
+    "timestamp": "2026-05-10 03:31:58.580492",
+    "data": {
+      "event": "TASK_COMPLETED",
+      "details": {
+        "task": "GEOMETRY_ANALYSIS"
+      }
+    },
+    "metadata": {}
+  }
+]
